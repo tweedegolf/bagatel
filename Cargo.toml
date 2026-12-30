@@ -37,7 +37,7 @@ webservice = ["dep:tokio", "dep:serde_json", "dep:serde", "dep:percent-encoding"
 [dependencies]
 zstd = { version = "0.14", optional = true }
 percent-encoding = { version = "2", optional = true }
-quick-xml = { version = "0.42", optional = true }
+quick-xml = { version = "0.43", optional = true }
 rayon = { version = "1", optional = true }
 serde = { version = "1", features = ["derive"], optional = true }
 serde_json = { version = "1", optional = true }
